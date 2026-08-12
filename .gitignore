@@ -1,0 +1,18 @@
+# Challenge reference files
+DESAFIO TÉCNICO - ORIENTAÇÕES.pdf
+barra-lateral.png
+
+# Dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/tasks.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
